@@ -1,0 +1,190 @@
+body{
+    font-family: "Montserrat";
+}
+
+
+#title{
+    background-color: #ff4c68;
+    color: #fff;
+}
+
+.title-image{
+    width: 60%;
+    transform: rotate(25deg);
+    position: absolute;
+}
+
+#title h1{
+    font-size: 3rem;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+#title .btn-outline-light{
+    margin-left: 1rem;
+
+}
+
+.container-fluid{
+    padding: 3% 15% 7%
+}
+
+/* navigation Bar */
+.navbar-brand{
+    font-family: "Ubuntu";
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.navbar{
+    padding-bottom: 4.5rem;
+}
+
+.nav-item{
+    padding: 0 10px;
+}
+
+.nav-link{
+    font-size: 1.2rem;
+    margin-left: 2rem;
+    font-family: "Montserrat-light";
+}
+
+
+/*-------------features------------*/
+#features{
+    padding: 7% 15%; 
+    text-align: center;
+    background-color: #fff;
+    z-index: 1;
+    position: relative;
+}
+
+#features i{
+    color:#ef8172;
+    padding-bottom: 20px;
+}
+
+#features i:hover{
+    color:#ff4c68;   
+}
+
+#features h3{
+    padding-bottom: 20px; 
+    font-weight: 610;
+}
+
+#features p{
+    color: #8f8f8f;
+}
+
+/* ................Testimonia Section........... */
+#testimonials {
+    text-align: center;
+    background-color: #ef8172;
+    color: #fff;
+}
+
+#testimonials h2{
+ font-family: "Montserrat-bolt";   
+ font-weight: 900;
+ line-height: 1.5;
+}
+
+#testimonials img{
+    width: 10%;
+    border-radius: 100%;
+    margin-right: 20px;
+}
+
+.carousel-item{
+    padding: 7% 15%;
+}
+
+/*..........Press section............. */
+#press{
+    background-color: #ef8172;
+    text-align: center;
+    padding-bottom: 3%;
+}
+
+#press img{
+    width: 15%; 
+    margin: 20px 20px 50px;
+}
+
+/*..........Pricing section............. */
+
+#pricing{
+    padding: 100px;
+    text-align: center;
+}
+
+.pricing-column{
+    padding: 3% 2%;
+}
+
+/* Call To Action section */
+#cta{
+    background-color: #ff4c68;
+    color: #fff;
+    padding: 7% 15%;
+    text-align: center;
+}
+
+#cta h3{
+    font-size: 50px;
+    padding-bottom: 40px;
+}
+
+#cta button{
+    margin-left: 30px;
+} 
+
+/* Footer Section  */
+
+#footer{
+    color:#8f8f8f;
+    padding: 7% 15%;
+    text-align: center;
+}
+
+    
+#footer p{
+    color: #8f8f8f;
+    padding-top: 2rem;
+    padding: 7% 15%;
+}
+
+#footer{ 
+    color: (17, 1, 1);
+    padding: 5px 5px;
+}
+
+/* ............... media section ..................*/  
+
+@media (max-width: 1024px) {
+    .title-image{
+        width: 50%;
+        transform: rotate(0);
+        position: static;
+        padding-top: 30px;
+    }
+}
+
+#title{
+     text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
